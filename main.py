@@ -688,6 +688,7 @@ setup_logging()
 app = QtWidgets.QApplication(sys.argv)
 application = MainWindow()
 app.setApplicationName("Linux PredatorSense")
+app.setWindowIcon(QtGui.QIcon(get_resource_path('app_icon.ico')))
 application.setFixedSize(application.WIDTH, application.HEIGHT) # Makes the window not resizeable
 application.setWindowIcon(QtGui.QIcon(get_resource_path('app_icon.ico')))
 ## Set global window opacity

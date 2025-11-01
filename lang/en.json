@@ -1,0 +1,102 @@
+{
+  "app": {
+    "title": "Linux PredatorSense",
+    "window_title": "Predator Sense™"
+  },
+  "tabs": {
+    "home": "Home",
+    "monitoring": "Monitoring"
+  },
+  "status": {
+    "title": "Status",
+    "power_status": "Power Status:",
+    "battery_status": "Battery Status:",
+    "charge_limit": "Charge Limit:",
+    "predator_mode": "Predator Mode:"
+  },
+  "power": {
+    "plugged": "Plugged",
+    "unplugged": "Unplugged",
+    "charging": "Charging",
+    "discharging": "Discharging",
+    "not_in_use": "Battery Not In Use",
+    "on": "On",
+    "off": "Off"
+  },
+  "modes": {
+    "title": "Mode",
+    "quiet": "Quiet",
+    "default": "Default",
+    "extreme": "Extreme",
+    "turbo": "Turbo"
+  },
+  "temperatures": {
+    "title": "Temperatures",
+    "cpu": "CPU:",
+    "gpu": "GPU:",
+    "sys": "SYS:"
+  },
+  "fans": {
+    "title": "Fan RPM",
+    "cpu": "CPU:",
+    "gpu": "GPU:",
+    "rpm": "RPM"
+  },
+  "misc": {
+    "title": "Misc",
+    "kb_timeout": "KB Timeout",
+    "lcd_overdrive": "LCD Overdrive",
+    "usb_charging": "USB Charging",
+    "charge_limit": "Charge Limit"
+  },
+  "undervolt": {
+    "title": "Undervolt",
+    "voltage": "Voltage:",
+    "min_max": "Min / Max:",
+    "status": "Status:",
+    "details": "Details",
+    "metric": "Metric",
+    "value": "Value",
+    "no_data": "No data available",
+    "unsupported": "Undervolt is not supported on this system",
+    "error": "Error retrieving undervolt data",
+    "timeout": "Timeout while querying undervolt"
+  },
+  "global": {
+    "title": "Global",
+    "auto": "Auto",
+    "turbo": "Turbo"
+  },
+  "cpu_fan": {
+    "title": "CPU Fan",
+    "auto": "Auto",
+    "manual": "Manual",
+    "max_speed": "Max speed"
+  },
+  "gpu_fan": {
+    "title": "GPU Fan",
+    "auto": "Auto",
+    "manual": "Manual",
+    "max_speed": "Max speed"
+  },
+  "buttons": {
+    "exit": "Exit",
+    "reset": "Reset",
+    "undervolt": "Undervolt"
+  },
+  "charts": {
+    "voltage": "Voltage",
+    "cpu_temp": "CPU Temp",
+    "gpu_temp": "GPU Temp",
+    "sys_temp": "SYS Temp",
+    "cpu_fan": "CPU Fan",
+    "gpu_fan": "GPU Fan",
+    "samples": "Samples",
+    "voltage_unit": "V",
+    "temp_unit": "°",
+    "rpm_unit": "RPM"
+  }
+}
+
+
+

@@ -1,0 +1,24 @@
+{
+  "language": "es",
+  "window": {
+    "width": 480,
+    "height": 680,
+    "x": -1,
+    "y": -1
+  },
+  "monitoring": {
+    "update_interval": 1000,
+    "chart_samples": 64
+  },
+  "fan_control": {
+    "cpu_manual_speed": 30,
+    "gpu_manual_speed": 30
+  },
+  "undervolt": {
+    "core_offset": 80,
+    "cache_offset": 80
+  },
+  "theme": {
+    "dark_mode": true
+  }
+}
