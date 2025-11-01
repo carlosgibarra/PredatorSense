@@ -2,7 +2,7 @@ import logging
 import os
 import re
 import sys
-from typing import List, Optional
+from typing import List, Optional, Tuple
 
 
 # Constantes
@@ -76,5 +76,31 @@ def get_resource_path(relative_path: str) -> str:
     """
     base_path = getattr(sys, '_MEIPASS', os.path.dirname(os.path.abspath(__file__)))
     return os.path.join(base_path, relative_path)
+
+
+def parse_undervolt_output(raw: str) -> List[Tuple[str, str]]:
+    """Convierte la salida del script undervolt en pares (métrica, valor).
+
+    - Separa líneas con formato "clave: valor".
+    - Mantiene cualquier texto adicional (como unidades o paréntesis) en el valor.
+    - Ignora líneas vacías; las líneas sin ':' se mantienen con valor vacío.
+    """
+    metrics: List[Tuple[str, str]] = []
+
+    if not raw:
+        return metrics
+
+    for line in raw.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+
+        if ':' in line:
+            key, value = line.split(':', 1)
+            metrics.append((key.strip(), value.strip()))
+        else:
+            metrics.append((line, ''))
+
+    return metrics
 
 

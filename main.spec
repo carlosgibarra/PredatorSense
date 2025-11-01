@@ -7,10 +7,10 @@ from PyInstaller.utils.hooks import collect_submodules
 
 
 a = Analysis(
-    ['main.py'],
+    ['main_new.py'],
     pathex=[],
     binaries=[],
-    datas=[('app_icon.ico', '.'), ('fonts', 'fonts'), ('PredatorLogo.png', '.'), ('LinuxPredatorSense.png', '.')],
+    datas=[('app_icon.ico', '.'), ('PredatorLogo.png', '.'), ('fonts', 'fonts'), ('lang', 'lang')],
     hiddenimports=[
         'PyQt5',
         'PyQt5.QtCore',
@@ -41,7 +41,7 @@ exe = EXE(
     a.zipfiles,
     a.datas,
     [],
-    name='main',
+    name='main_new',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,

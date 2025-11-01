@@ -1,0 +1,102 @@
+{
+  "app": {
+    "title": "Linux PredatorSense",
+    "window_title": "Predator Sense™"
+  },
+  "tabs": {
+    "home": "Inicio",
+    "monitoring": "Monitoreo"
+  },
+  "status": {
+    "title": "Estado",
+    "power_status": "Estado de Energía:",
+    "battery_status": "Estado de Batería:",
+    "charge_limit": "Límite de Carga:",
+    "predator_mode": "Modo Predator:"
+  },
+  "power": {
+    "plugged": "Conectado",
+    "unplugged": "Desconectado",
+    "charging": "Cargando",
+    "discharging": "Descargando",
+    "not_in_use": "Batería No En Uso",
+    "on": "Activado",
+    "off": "Desactivado"
+  },
+  "modes": {
+    "title": "Modo",
+    "quiet": "Silencioso",
+    "default": "Por Defecto",
+    "extreme": "Extremo",
+    "turbo": "Turbo"
+  },
+  "temperatures": {
+    "title": "Temperaturas",
+    "cpu": "CPU:",
+    "gpu": "GPU:",
+    "sys": "SYS:"
+  },
+  "fans": {
+    "title": "RPM Ventiladores",
+    "cpu": "CPU:",
+    "gpu": "GPU:",
+    "rpm": "RPM"
+  },
+  "misc": {
+    "title": "Misceláneo",
+    "kb_timeout": "Timeout KB",
+    "lcd_overdrive": "LCD Overdrive",
+    "usb_charging": "Carga USB",
+    "charge_limit": "Límite de Carga"
+  },
+  "undervolt": {
+    "title": "Undervolt",
+    "voltage": "Voltaje:",
+    "min_max": "Mín / Máx:",
+    "status": "Estado:",
+    "details": "Detalles",
+    "metric": "Métrica",
+    "value": "Valor",
+    "no_data": "Sin datos disponibles",
+    "unsupported": "Undervolt no soportado en este sistema",
+    "error": "Error al obtener datos de undervolt",
+    "timeout": "Tiempo de espera excedido al consultar undervolt"
+  },
+  "global": {
+    "title": "Global",
+    "auto": "Automático",
+    "turbo": "Turbo"
+  },
+  "cpu_fan": {
+    "title": "Ventilador CPU",
+    "auto": "Automático",
+    "manual": "Manual",
+    "max_speed": "Velocidad Máxima"
+  },
+  "gpu_fan": {
+    "title": "Ventilador GPU",
+    "auto": "Automático",
+    "manual": "Manual",
+    "max_speed": "Velocidad Máxima"
+  },
+  "buttons": {
+    "exit": "Salir",
+    "reset": "Reiniciar",
+    "undervolt": "Undervolt"
+  },
+  "charts": {
+    "voltage": "Voltaje",
+    "cpu_temp": "Temp CPU",
+    "gpu_temp": "Temp GPU",
+    "sys_temp": "Temp SYS",
+    "cpu_fan": "Ventilador CPU",
+    "gpu_fan": "Ventilador GPU",
+    "samples": "Muestras",
+    "voltage_unit": "V",
+    "temp_unit": "°C",
+    "rpm_unit": "RPM"
+  }
+}
+
+
+

@@ -7,12 +7,12 @@ if [ "$EUID" -ne 0 ]; then
 fi
 
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-BIN_SOURCE="$PROJECT_DIR/dist/main"
+BIN_SOURCE="$PROJECT_DIR/dist/main_new"
 BIN_REAL="/usr/bin/predator-sense-no-launch"
 BIN_WRAPPER="/usr/bin/predator-sense"
 DESKTOP_FILE="/usr/share/applications/predator-sense.desktop"
-ICON_SRC_PNG="$PROJECT_DIR/LinuxPredatorSense.png"
-ICON_DST="/usr/share/pixmaps/predator-sense.png"
+ICON_SRC_ICO="$PROJECT_DIR/app_icon.ico"
+ICON_DST="/usr/share/pixmaps/predator-sense.ico"
 FONTS_SRC="$PROJECT_DIR/fonts"
 FONTS_DST="/usr/local/share/fonts/predatorsense"
 
@@ -40,18 +40,17 @@ Type=Application
 Name=Linux PredatorSense
 Comment=Control de ventiladores Acer Predator
 Exec=/usr/bin/predator-sense
-Icon=predator-sense
+Icon=/usr/share/pixmaps/predator-sense.ico
 Terminal=false
 Categories=System;Utility;
 EOF
 
-	echo -e "\033[0;32mInstalando icono...\033[0m"
-	if [ -f "$ICON_SRC_PNG" ]; then
-		install -Dm644 "$ICON_SRC_PNG" "$ICON_DST"
-	else
-		# Fallback a ico si no existe el PNG
-		install -Dm644 "$PROJECT_DIR/app_icon.ico" "/usr/share/icons/predator-sense"
-	fi
+echo -e "\033[0;32mInstalando icono...\033[0m"
+if [ -f "$ICON_SRC_ICO" ]; then
+    install -Dm644 "$ICON_SRC_ICO" "$ICON_DST"
+else
+    echo -e "\033[0;33mAdvertencia: no se encontró app_icon.ico, se omite la instalación del icono.\033[0m"
+fi
 
 	echo -e "\033[0;32mInstalando fuentes personalizadas...\033[0m"
 	if [ -d "$FONTS_SRC" ]; then

@@ -1,7 +1,7 @@
 ## Linux PredatorSense™ for P-T314-51S
 ### Control de velocidad de ventiladores, modos de juego y undervolting en Linux. Esta aplicación está diseñada para Acer Predator Helios 300 (modelo P-T314-51S).
 
-![Predator Sense](LinuxPredatorSense.png)
+![Predator Sense](app_icon.ico)
 
 ## Descargo de responsabilidad:
 * Secure Boot **SÍ** es compatible si solo usas el paquete ```acpi_ec```.
